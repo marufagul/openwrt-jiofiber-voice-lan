@@ -18,6 +18,7 @@
 > [!TIP]
 > ### 📦 Complete Jio OpenWrt Ecosystem Suite
 > • 📞 **Home Landline Voice Gateway:** [openwrt-jiofiber-voice-lan](https://github.com/marufagul/openwrt-jiofiber-voice-lan) *(This Repo - Free landline calls over Wi-Fi via JioJoin & SIP)*  
+> • 📖 **Master Architecture Handbook:** [unlock-jio-router](https://github.com/marufagul/unlock-jio-router) *(Complete architectural breakdown)*
 > • 🚀 **5G WAN & Wi-Fi 6 Engine:** [jio-airfiber-openwrt-5g-wan](https://github.com/marufagul/jio-airfiber-openwrt-5g-wan) *(2.5G Wire-Speed, 464XLAT & HE160 Wi-Fi for JIDU6401)*  
 > • 🌍 **Global Cloud Asterisk PBX:** [jiofiber-asterisk-global-pbx](https://github.com/marufagul/jiofiber-asterisk-global-pbx) *(Zero roaming landline calling on your phone worldwide)*
 
@@ -198,6 +199,20 @@ Simply run <code>/etc/jio-voice/backup_restore.sh --restore</code>. Your router 
 </details>
 
 ---
+
+
+---
+
+## ❓ Frequently Asked Questions & OTP Verification
+
+### Can I receive OTPs on my Jio landline through JioJoin or softphones?
+- **SMS OTPs:** Jio landline numbers do NOT support SMS text messages. During initial JioJoin app pairing, the verification OTP is sent via SMS to your **Registered Mobile Number (RMN)** linked to your JioFiber account.
+- **Voice Call OTPs:** **100% Supported!** Automated verification phone calls (Google, WhatsApp, Microsoft, Bank 2FA) ring directly on your softphone (MicroSIP, Linphone) and inside the JioJoin app.
+
+---
+
+## 🔍 Search & Device Index
+`JioFiber landline OpenWrt`, `Jio AirFiber voice VLAN 406`, `JioJoin app router gateway`, `JIDU6401 SIP voice`, `hgw-voice-app Sercomm`, `MicroSIP Jio landline`, `Linphone Jio voice`, `SSDP beacon JioJoin`.
 
 ## 📄 License
 
